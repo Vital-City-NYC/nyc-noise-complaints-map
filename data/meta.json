@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02T09:02:55+00:00",
+  "generated": "2026-12-03T17:51:11+00:00",
   "since": "2025-01-01T00:00:00",
-  "until": "2026-12-02T00:00:00",
-  "total_rows": 1531167,
+  "until": "2026-12-03T00:00:00",
+  "total_rows": 1532622,
   "rows_excluded_artifact": 128405,
   "rows_excluded_geo": 0,
   "subtypes": [
@@ -16,19 +16,19 @@
     "Noise - House of Worship"
   ],
   "subtype_counts": {
-    "Noise - Residential": 810959,
-    "Noise - Street/Sidewalk": 341690,
-    "Noise - Commercial": 120965,
-    "Noise": 113333,
-    "Noise - Vehicle": 92022,
-    "Noise - Helicopter": 28877,
-    "Noise - Park": 17969,
-    "Noise - House of Worship": 5352
+    "Noise - Residential": 811737,
+    "Noise - Street/Sidewalk": 341884,
+    "Noise - Commercial": 121074,
+    "Noise": 113561,
+    "Noise - Vehicle": 92119,
+    "Noise - Helicopter": 28917,
+    "Noise - Park": 17973,
+    "Noise - House of Worship": 5357
   },
   "min_chronic": 10,
   "hex_resolution": 8,
   "saturday_date": "2026-11-28",
   "saturday_count": 1651,
-  "violations_fetched": 5668,
-  "violations_plotted": 5566
+  "violations_fetched": 5727,
+  "violations_plotted": 5625
 }
