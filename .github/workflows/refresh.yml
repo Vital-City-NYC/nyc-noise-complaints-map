@@ -27,11 +27,14 @@ jobs:
       - name: Build data
         run: python3 scripts/build_data.py
 
+      - name: Build chart-data.json for the site's chart buttons
+        run: python3 scripts/build_chart_data.py
+
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data scripts/.geocode_cache.json
+          git add data charts/chart-data.json scripts/.geocode_cache.json
           if git diff --staged --quiet; then
             echo "No changes."
           else
