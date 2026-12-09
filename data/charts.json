@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-05T18:51:31+00:00",
+ "generated": "2026-12-09T00:36:15+00:00",
  "window": {
   "since": "2025-01-01",
-  "until": "2026-12-05",
-  "last_day": "2026-12-04",
-  "days": 703,
+  "until": "2026-12-08",
+  "last_day": "2026-12-07",
+  "days": 706,
   "months": 23,
-  "label_long": "January 1, 2025 through December 4, 2026",
+  "label_long": "January 1, 2025 through December 7, 2026",
   "label_short": "Jan 2025 to Dec 2026",
   "label_sentence": "January 2025 to December 2026"
  },
- "total": 1407419,
- "per_day": 2002,
+ "total": 1414074,
+ "per_day": 2003,
  "subtypes": [
   {
    "type": "Noise - Residential",
-   "n": 685006,
+   "n": 688687,
    "pct": 48.7,
    "buckets": [
-    82669,
-    117604,
-    305803,
-    178930
+    83172,
+    118282,
+    307296,
+    179937
    ],
    "bucket_pct": [
     12,
@@ -32,13 +32,13 @@
   },
   {
    "type": "Noise - Street/Sidewalk",
-   "n": 342363,
+   "n": 343551,
    "pct": 24.3,
    "buckets": [
-    22819,
-    53537,
-    178937,
-    87070
+    22923,
+    53843,
+    179415,
+    87370
    ],
    "bucket_pct": [
     7,
@@ -49,30 +49,30 @@
   },
   {
    "type": "Noise - Commercial",
-   "n": 121327,
+   "n": 122061,
    "pct": 8.6,
    "buckets": [
-    7377,
-    12725,
-    63681,
-    37544
+    7420,
+    12819,
+    63983,
+    37839
    ],
    "bucket_pct": [
     6,
-    10,
+    11,
     52,
     31
    ]
   },
   {
    "type": "Noise",
-   "n": 114059,
+   "n": 114618,
    "pct": 8.1,
    "buckets": [
-    37449,
-    25109,
-    35067,
-    16434
+    37712,
+    25243,
+    35149,
+    16514
    ],
    "bucket_pct": [
     33,
@@ -83,13 +83,13 @@
   },
   {
    "type": "Noise - Vehicle",
-   "n": 92340,
+   "n": 92742,
    "pct": 6.6,
    "buckets": [
-    14082,
-    20673,
-    38814,
-    18771
+    14125,
+    20754,
+    38980,
+    18883
    ],
    "bucket_pct": [
     15,
@@ -100,12 +100,12 @@
   },
   {
    "type": "Noise - Helicopter",
-   "n": 28979,
+   "n": 29002,
    "pct": 2.1,
    "buckets": [
-    6622,
-    13645,
-    8329,
+    6630,
+    13658,
+    8331,
     383
    ],
    "bucket_pct": [
@@ -117,13 +117,13 @@
   },
   {
    "type": "Noise - Park",
-   "n": 17982,
+   "n": 18043,
    "pct": 1.3,
    "buckets": [
-    1197,
-    3001,
-    10089,
-    3695
+    1199,
+    3021,
+    10122,
+    3701
    ],
    "bucket_pct": [
     7,
@@ -134,12 +134,12 @@
   },
   {
    "type": "Noise - House of Worship",
-   "n": 5363,
+   "n": 5370,
    "pct": 0.4,
    "buckets": [
     1278,
-    2190,
-    1114,
+    2195,
+    1116,
     781
    ],
    "bucket_pct": [
@@ -153,27 +153,27 @@
  "boroughs": [
   {
    "name": "Brooklyn",
-   "n": 401777
+   "n": 403699
   },
   {
    "name": "Manhattan",
-   "n": 350986
+   "n": 352913
   },
   {
    "name": "Bronx",
-   "n": 317026
+   "n": 318425
   },
   {
    "name": "Queens",
-   "n": 301833
+   "n": 303076
   },
   {
    "name": "Staten Island",
-   "n": 35761
+   "n": 35924
   },
   {
    "name": "Unspecified",
-   "n": 36
+   "n": 37
   }
  ],
  "bucket_labels": [
@@ -221,9 +221,9 @@
   },
   {
    "year": 2026,
-   "n": 701353,
+   "n": 708008,
    "partial": true,
-   "through": "Dec 4"
+   "through": "Dec 7"
   }
  ]
 }
