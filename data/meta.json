@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T00:36:15+00:00",
+  "generated": "2026-12-10T00:32:37+00:00",
   "since": "2025-01-01T00:00:00",
-  "until": "2026-12-08T00:00:00",
-  "total_rows": 1542480,
+  "until": "2026-12-09T00:00:00",
+  "total_rows": 1543829,
   "rows_excluded_artifact": 128406,
   "rows_excluded_geo": 0,
   "subtypes": [
@@ -16,14 +16,14 @@
     "Noise - House of Worship"
   ],
   "subtype_counts": {
-    "Noise - Residential": 817091,
-    "Noise - Street/Sidewalk": 343551,
-    "Noise - Commercial": 122061,
-    "Noise": 114620,
-    "Noise - Vehicle": 92742,
-    "Noise - Helicopter": 29002,
-    "Noise - Park": 18043,
-    "Noise - House of Worship": 5370
+    "Noise - Residential": 817859,
+    "Noise - Street/Sidewalk": 343750,
+    "Noise - Commercial": 122134,
+    "Noise": 114837,
+    "Noise - Vehicle": 92828,
+    "Noise - Helicopter": 29003,
+    "Noise - Park": 18047,
+    "Noise - House of Worship": 5371
   },
   "min_chronic": 10,
   "hex_resolution": 8,
