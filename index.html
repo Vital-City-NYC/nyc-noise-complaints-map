@@ -392,6 +392,22 @@
   .ncm-panel-body { padding: 14px 16px 18px; }
   .ncm-title { font-size: 19px; }
 }
+
+/* Embeds in an article column (900px or narrower): stack the controls BELOW the map
+   at their full height instead of overlaying a scrolling box on a short map. The
+   iframe grows to fit (height is posted to the host page). Fullscreen keeps the
+   overlay layout. */
+@media (max-width: 900px) {
+  .ncm-root.is-embed:not(.is-fs) { height: auto; }
+  .ncm-root.is-embed:not(.is-fs) #ncm-map { position: relative; inset: auto; height: 480px; }
+  .ncm-root.is-embed:not(.is-fs) .ncm-panel {
+    position: static; width: 100%; max-height: none; overflow: visible;
+    border: 0; border-top: 1px solid var(--ncm-black);
+  }
+}
+@media (max-width: 520px) {
+  .ncm-root.is-embed:not(.is-fs) #ncm-map { height: 380px; }
+}
 </style>
 </head>
 <body style="margin:0;padding:0;background:#f7f6f1;">
@@ -563,6 +579,8 @@
     window.addEventListener('resize', postHeight);
     let n = 0;
     const t = setInterval(() => { postHeight(); if (++n > 12) clearInterval(t); }, 300);
+    // Re-post whenever the content height changes (panel sections opening, data loading).
+    if (window.ResizeObserver) new ResizeObserver(postHeight).observe(ROOT);
   }
 
   // Fullscreen toggle: requests fullscreen on the mount node so the map fills the screen.
