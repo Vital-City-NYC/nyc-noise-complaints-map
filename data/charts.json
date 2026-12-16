@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-15T07:38:24+00:00",
+ "generated": "2026-12-16T04:55:02+00:00",
  "window": {
   "since": "2025-01-01",
-  "until": "2026-12-15",
-  "last_day": "2026-12-14",
-  "days": 713,
+  "until": "2026-12-16",
+  "last_day": "2026-12-15",
+  "days": 714,
   "months": 23,
-  "label_long": "January 1, 2025 through December 14, 2026",
+  "label_long": "January 1, 2025 through December 15, 2026",
   "label_short": "Jan 2025 to Dec 2026",
   "label_sentence": "January 2025 to December 2026"
  },
  "total": 1426799,
- "per_day": 2001,
+ "per_day": 1998,
  "subtypes": [
   {
    "type": "Noise - Residential",
@@ -223,7 +223,7 @@
    "year": 2026,
    "n": 720732,
    "partial": true,
-   "through": "Dec 14"
+   "through": "Dec 15"
   }
  ]
 }

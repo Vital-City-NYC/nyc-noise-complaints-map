@@ -6,7 +6,7 @@
     "by-type"
    ],
    "title": "Half of all 311 noise calls are about your neighbors",
-   "subtitle": "311 noise complaints by category, January 1, 2025 through December 14, 2026",
+   "subtitle": "311 noise complaints by category, January 1, 2025 through December 15, 2026",
    "tables": [
     {
      "name": "By category",
@@ -72,7 +72,7 @@
     "by-time"
    ],
    "title": "Each kind of noise peaks at a different time of day",
-   "subtitle": "Share of each category's complaints filed in each block of the day, January 1, 2025 through December 14, 2026",
+   "subtitle": "Share of each category's complaints filed in each block of the day, January 1, 2025 through December 15, 2026",
    "tables": [
     {
      "name": "Share by time of day",
@@ -156,7 +156,7 @@
     "by-borough"
    ],
    "title": "The Bronx and Manhattan call 311 about noise the most, per person",
-   "subtitle": "311 noise complaints by borough, January 1, 2025 through December 14, 2026",
+   "subtitle": "311 noise complaints by borough, January 1, 2025 through December 15, 2026",
    "tables": [
     {
      "name": "By borough",
@@ -251,7 +251,7 @@
        706053
       ],
       [
-       "2026 (through Dec 14)",
+       "2026 (through Dec 15)",
        720732
       ]
      ]
