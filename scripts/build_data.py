@@ -95,37 +95,55 @@ def fetch_count(since: str, until: str) -> int:
     return int(rows[0].get("count", rows[0].get("count_1", 0))) if rows else 0
 
 
+def month_windows(since: str, until: str) -> list[tuple[str, str]]:
+    """Split [since, until) at calendar-month starts, with no gaps or overlaps."""
+    windows = []
+    start = since
+    while start < until:
+        year, month = int(start[:4]), int(start[5:7])
+        year, month = (year + 1, 1) if month == 12 else (year, month + 1)
+        end = min(f"{year:04d}-{month:02d}-01T00:00:00", until)
+        windows.append((start, end))
+        start = end
+    return windows
+
+
 def fetch_all(since: str, until: str, limit: int = PAGE_SIZE) -> list[dict]:
+    """Fetch every noise complaint in [since, until), one calendar month at a time.
+
+    Paging the whole period with one growing $offset makes Socrata sort and skip
+    everything before it, and past ~1M rows those requests time out. Within a
+    month the offset stays small. unique_key breaks ties between complaints that
+    share a timestamp, so rows can't repeat or drop at a page boundary.
+    """
     select = ",".join([
         "created_date", "complaint_type", "descriptor",
         "latitude", "longitude", "incident_address", "borough", "community_board",
     ])
-    where = (
-        f"complaint_type LIKE 'Noise%' "
-        f"AND created_date >= '{since}' "
-        f"AND created_date < '{until}' "
-        f"AND latitude IS NOT NULL"
-    )
     out: list[dict] = []
-    offset = 0
-    while True:
-        qs = urllib.parse.urlencode({
-            "$select": select,
-            "$where": where,
-            "$order": "created_date",
-            "$limit": limit,
-            "$offset": offset,
-        })
-        url = f"{API_BASE}?{qs}"
-        sys.stderr.write(f"  fetching offset={offset:,}…\n")
-        page = http_get_json(url)
-        if not page:
-            break
-        out.extend(page)
-        if len(page) < limit:
-            break
-        offset += limit
-        time.sleep(0.1)
+    for start, end in month_windows(since, until):
+        where = (
+            f"complaint_type LIKE 'Noise%' "
+            f"AND created_date >= '{start}' "
+            f"AND created_date < '{end}' "
+            f"AND latitude IS NOT NULL"
+        )
+        offset = 0
+        while True:
+            qs = urllib.parse.urlencode({
+                "$select": select,
+                "$where": where,
+                "$order": "created_date,unique_key",
+                "$limit": limit,
+                "$offset": offset,
+            })
+            sys.stderr.write(f"  fetching {start[:7]} offset={offset:,}…\n")
+            page = http_get_json(f"{API_BASE}?{qs}")
+            out.extend(page)
+            if len(page) < limit:
+                break
+            offset += limit
+            time.sleep(0.1)
     return out
 
 
