@@ -6,7 +6,7 @@
     "by-type"
    ],
    "title": "Half of all 311 noise calls are about your neighbors",
-   "subtitle": "311 noise complaints by category, January 1, 2025 through December 23, 2026",
+   "subtitle": "311 noise complaints by category, January 1, 2025 through December 24, 2026",
    "tables": [
     {
      "name": "By category",
@@ -18,42 +18,42 @@
       ],
       [
        "Residential",
-       704074,
+       704938,
        "48.9%"
       ],
       [
        "Street, sidewalk",
-       347270,
+       347505,
        "24.1%"
       ],
       [
        "Commercial",
-       124477,
+       124579,
        "8.6%"
       ],
       [
        "Construction, equipment",
-       118052,
+       118281,
        "8.2%"
       ],
       [
        "Vehicle",
-       94167,
+       94251,
        "6.5%"
       ],
       [
        "Helicopter",
-       29278,
+       29292,
        "2.0%"
       ],
       [
        "Park",
-       18178,
+       18190,
        "1.3%"
       ],
       [
        "House of worship",
-       5409,
+       5410,
        "0.4%"
       ]
      ]
@@ -72,7 +72,7 @@
     "by-time"
    ],
    "title": "Each kind of noise peaks at a different time of day",
-   "subtitle": "Share of each category's complaints filed in each block of the day, January 1, 2025 through December 23, 2026",
+   "subtitle": "Share of each category's complaints filed in each block of the day, January 1, 2025 through December 24, 2026",
    "tables": [
     {
      "name": "Share by time of day",
@@ -156,7 +156,7 @@
     "by-borough"
    ],
    "title": "The Bronx and Manhattan call 311 about noise the most, per person",
-   "subtitle": "311 noise complaints by borough, January 1, 2025 through December 23, 2026",
+   "subtitle": "311 noise complaints by borough, January 1, 2025 through December 24, 2026",
    "tables": [
     {
      "name": "By borough",
@@ -169,31 +169,31 @@
       ],
       [
        "Brooklyn",
-       411824,
+       412263,
        2561225,
        161
       ],
       [
        "Manhattan",
-       360259,
+       360622,
        1597451,
        226
       ],
       [
        "Bronx",
-       323848,
+       324204,
        1356476,
        239
       ],
       [
        "Queens",
-       308447,
+       308778,
        2252196,
        137
       ],
       [
        "Staten Island",
-       36488,
+       36540,
        490687,
        74
       ]
@@ -251,8 +251,8 @@
        706053
       ],
       [
-       "2026 (through Dec 23)",
-       734838
+       "2026 (through Dec 24)",
+       736379
       ]
      ]
     }
